@@ -1,0 +1,23 @@
+meta {
+  name: Get User Profile Smoke
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{BASE_URL}}/users/1
+  body: none
+  auth: none
+}
+
+tests {
+  test("Status code is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+
+  test("User payload has valid email", function() {
+    const body = res.getBody();
+    expect(body.id).to.equal(1);
+    expect(body.email).to.be.a("string").and.include("@");
+  });
+}
