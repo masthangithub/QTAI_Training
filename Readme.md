@@ -1,4 +1,4 @@
-# Alchemy AI-QE Online Lab — Starter Repository
+# Masthan's AI-QE Online Lab — Starter Repository
 
 Welcome to the **AI Quality Engineering (QT P1 / QT P2 / QT P3)** hands-on lab repository!
 
